@@ -4,7 +4,8 @@ Minimal repro (NSH 0.9.0, Linux): a window size (`defaultSize`) together with a 
 (`titleBar: { style: "hidden" }`) lays out the first frame at about 390x844 until the user resizes the window.
 `windowSize()` already reports the right size.
 
-Each folder is one app. Run it with `nsh run <folder>`.
+Each folder is one app. Run it with `nsh run <folder>`. Its `tsconfig.json` extends `.nsh/tsconfig.json`, which is
+not in Git: the first `nsh run` or `nsh check` writes it.
 
 | Folder | `defaultSize` | Hidden title bar | Set in | Window child | Result |
 |---|---|---|---|---|---|

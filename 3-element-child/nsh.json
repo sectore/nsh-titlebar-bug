@@ -1,0 +1,16 @@
+{
+  "name": "titlebar-bug-3-element-child",
+  "id": "com.example.titlebarbug3",
+  "version": "0.1.0",
+  "build": 1,
+  "window": {
+    "defaultSize": {
+      "width": 1100,
+      "height": 760
+    },
+    "titleBar": {
+      "style": "hidden",
+      "height": 40
+    }
+  }
+}

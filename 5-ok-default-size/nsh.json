@@ -1,0 +1,12 @@
+{
+  "name": "titlebar-bug-5-ok-default-size",
+  "id": "com.example.titlebarbug5",
+  "version": "0.1.0",
+  "build": 1,
+  "window": {
+    "titleBar": {
+      "style": "hidden",
+      "height": 40
+    }
+  }
+}

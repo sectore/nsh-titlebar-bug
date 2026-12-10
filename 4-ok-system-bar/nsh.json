@@ -1,0 +1,12 @@
+{
+  "name": "titlebar-bug-4-ok-system-bar",
+  "id": "com.example.titlebarbug4",
+  "version": "0.1.0",
+  "build": 1,
+  "window": {
+    "defaultSize": {
+      "width": 1100,
+      "height": 760
+    }
+  }
+}

@@ -1,0 +1,8 @@
+.nsh/
+
+# Local dev shell from a sibling devgc checkout
+.envrc
+.direnv/
+
+# Draft of the NSH issue, posted on GitHub
+ISSUE.md

@@ -1,5 +1,7 @@
 # nsh-titlebar-bug
 
+Issue: https://github.com/longbridge/nsh/issues/5541
+
 Minimal repro (NSH 0.9.0, Linux): a window size (`defaultSize`) together with a hidden title bar
 (`titleBar: { style: "hidden" }`) lays out the first frame at about 390x844 until the user resizes the window.
 `windowSize()` already reports the right size.

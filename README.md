@@ -2,6 +2,8 @@
 
 Issue: https://github.com/longbridge/nsh/issues/5541
 
+Fix: https://github.com/longbridge/nsh/pull/5552 (NSH `main`, after 0.9.0)
+
 Minimal repro (NSH 0.9.0, Linux): a window size (`defaultSize`) together with a hidden title bar
 (`titleBar: { style: "hidden" }`) lays out the first frame at about 390x844 until the user resizes the window.
 `windowSize()` already reports the right size.
